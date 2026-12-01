@@ -2,10 +2,22 @@
 [![LinkedIn Badge](https://img.shields.io/badge/-LinkedIn-blue?style=social&logo=Linkedin&logoColor=blue&link=https://www.linkedin.com/in/malvika-jadhav/)](https://www.linkedin.com/in/malvika-jadhav/)
 [![Twitter Follow](https://img.shields.io/twitter/follow/JadhavMalvika?style=social)](https://twitter.com/JadhavMalvika)
 
-<h1>Hi I'm Malvika!</h1>
-<h2>Hello from sunny Florida, where I'm unraveling Android app mysteries at the Florida Institute of Cybersecurity! 🔍 With big data by my side, and tools like Docker and reverse engineering in my toolkit, I’m on the lookout for vulnerabilities. My days involve automation pipelines, dynamic analysis, and ensuring our personal info stays personal. Let’s make the digital world a tad safer, one app at a time! 📱 #SafetyFirst #DataDetective #DataPrivacyAdvocate</h2>
+### Hi, I'm Malvika.
 
-<h3><a href="https://malvikajadhav.github.io/">Check out my work and join me on this journey to make our digital pockets a bit more secure! 💼📱</a></h3>
+I study what happens when AI meets people who want to hurt someone they know.
+
+A stalker and the person being stalked often type the same question into a chatbot. I want to know what the model thinks it knows about who is asking, and whether that decides the answer. Right now I'm poking at this with activation steering and ablation on open-weight models.
+
+Before this I spent a lot of time reading things most people avoid:
+
+- 8,421 Android stalkerware apps. 98.6% say one thing in the store and do another in the code.
+- 282,154 forum posts from people who make synthetic intimate images of real people. More than half of the new creators had talked to a tutorial-giver first.
+- The inside of code LLMs, where about 40% of the parts that handle secure coding also handle coding in general. That is why making a model safer usually makes it worse at its job.
+
+PhD student at the University of Florida (FICS), working with Vincent Bindschaedler.
+
+Papers, talks and CV: [malvikajadhav.github.io](https://malvikajadhav.github.io) · jadhav.m@ufl.edu
+
 
 <h3>Things I code with</h3>
 

@@ -59,4 +59,3 @@ Papers, talks and CV: [malvikajadhav.github.io](https://malvikajadhav.github.io)
   <img alt="Git Pages" src="https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=GitHub%20Pages&logoColor=white" />
 </p>
 
-<h3>My current Tableau Endeavors:</h3>
